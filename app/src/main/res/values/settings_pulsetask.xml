@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_page_general">Appearance &amp; gestures</string>
+    <string name="settings_page_notifications">Reminders &amp; alarms</string>
+    <string name="settings_page_lock">Alarm &amp; lock screen</string>
+    <string name="settings_summary_lock">Volume, spoken titles, screen wake and privacy</string>
+    <string name="settings_page_permissions">Permissions &amp; alarm tests</string>
+    <string name="settings_summary_permissions">Notifications, full-screen access and Do Not Disturb</string>
+    <string name="settings_page_backup">Backup &amp; restore</string>
+    <string name="settings_summary_backup">Export, import and Android backup</string>
+    <string name="settings_alarm_vibration_voice">Volume and voice</string>
+    <string name="settings_alarm_volume_hint">PulseTask restores your previous alarm volume when ringing stops.</string>
+    <string name="settings_alarm_behavior">Screen while ringing</string>
+    <string name="settings_alarm_privacy">Lock-screen privacy</string>
+    <string name="settings_alarm_permissions">Alarm access</string>
+    <string name="settings_exact_title">Exact alarms</string>
+    <string name="settings_access_granted">Allowed</string>
+    <string name="settings_access_needed">Access needed</string>
+    <string name="settings_channel_high">High importance</string>
+    <string name="settings_channel_low">Set a high interruption level for full-screen alerts.</string>
+    <string name="settings_alarm_dnd">Do Not Disturb</string>
+    <string name="settings_test_audio_hint">Preview your current sound, vibration and voice settings.</string>
+    <string name="settings_test_30">Test alarm in 30 seconds</string>
+    <string name="settings_test_locked_hint">Lock the phone before the alarm starts to test the full-screen display.</string>
+    <string name="task_alerts">Task reminders</string>
+    <string name="notification_access">Notification permission</string>
+    <string name="test_needs_access">Allow notifications and exact alarms to test a scheduled alarm.</string>
+</resources>

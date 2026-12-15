@@ -1,0 +1,38 @@
+# IDE
+*.iml
+.idea/
+.DS_Store
+
+# Gradle
+.gradle/
+/build/
+/app/build/
+
+# Local config (chemin SDK, keystore)
+local.properties
+
+# Keystore
+*.jks
+*.keystore
+
+# Captures
+/captures/
+
+# Notes de dev internes (local uniquement, non publié)
+CLAUDE.md
+
+# Outils / assistant local (hors projet)
+.claude/
+
+# Assets sources locaux (l'icône 512 est déjà dans fastlane/.../icon.png)
+play_store_512.png
+
+# Fichiers d'un autre projet (dashboard toolchain), présents ici par erreur
+gen-toolchain.sh
+toolchain.json
+
+# Images générées / brouillons à la racine
+ChatGPT Image*.png
+
+# Aide-mémoire commandes dev (local uniquement, non publié)
+DEV-COMMANDS.md

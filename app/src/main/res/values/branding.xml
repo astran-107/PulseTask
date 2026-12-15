@@ -1,0 +1,6 @@
+<resources>
+    <color name="ic_launcher_background">#101C30</color>
+    <color name="splash_background">#101C30</color>
+    <string name="brand_pulse">Pulse</string>
+    <string name="brand_task">Task</string>
+</resources>

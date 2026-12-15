@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.PulseTask.Common" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/splash_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.PulseTask.Base" parent="Theme.PulseTask.Common"/>
+    <style name="Theme.PulseTask" parent="Theme.PulseTask.Base"/>
+    <style name="Theme.PulseTask.Alarm" parent="Theme.PulseTask.Base">
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="attachments" path="attachments/" />
+    <!-- Fichiers temporaires envoyés par « Partager » (photo du mode démo, QR code) -->
+    <cache-path name="shared" path="shared/" />
+</paths>

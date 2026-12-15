@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="216" viewBox="0 0 108 108" role="img" aria-label="PulseTask logo">
+  <defs><linearGradient id="navy" x2="0.8" y2="1"><stop stop-color="#243b58"/><stop offset="1" stop-color="#101c30"/></linearGradient></defs>
+  <rect x="16" y="16" width="76" height="76" rx="19" fill="url(#navy)" stroke="#51647d"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M72,43 A23.5,23.5 0,1 0,72,65 M67,32 L74,39" stroke="#fff" stroke-width="4.8"/>
+    <path d="M31,54H44L51,42L59,67L66,54H77" stroke="#d8bd83" stroke-width="4.6"/>
+  </g>
+</svg>

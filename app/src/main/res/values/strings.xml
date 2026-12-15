@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">PulseTask</string>
+
+    <!-- TopBar / menu -->
+    <string name="menu_export">Export</string>
+    <string name="menu_import">Import</string>
+    <string name="menu_calendar">Calendar</string>
+    <string name="calendar_pick_day_hint">Tap a day to see its tasks</string>
+    <string name="calendar_no_tasks_day">No tasks this day</string>
+    <string name="menu_settings">Settings</string>
+    <string name="cd_menu">Menu</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="search_hint">Tasks, notes &amp; checklists</string>
+    <string name="search_no_results">No matching tasks</string>
+    <string name="settings_section_backup">Backup options</string>
+    <string name="settings_swipe_label">Swipe actions</string>
+    <string name="settings_swipe_hint">Off by default to avoid marking a task done by accident. Swipe right to mark done, left to postpone — the buttons on each task work either way.</string>
+    <string name="settings_system_backup_label">Include in Android backup</string>
+    <string name="settings_system_backup_hint">Off by default: your tasks, notes and photos stay on this phone. When on, Android copies them to its automatic backup (often your Google account), handy to get them back on a new phone. A direct phone-to-phone transfer works either way. Copies already made are managed in the phone\'s backup settings.</string>
+    <string name="settings_export_not_encrypted">This backup is not encrypted. Store it somewhere private.</string>
+    <string name="notif_banner_message">Notifications are off</string>
+    <string name="notif_banner_action">Enable</string>
+    <string name="backup_banner_message">It\'s been a while — back up your tasks</string>
+    <string name="backup_banner_dismiss">Dismiss</string>
+    <string name="fab_new_task">New task</string>
+
+    <!-- Empty state -->
+    <string name="empty_title">No tasks</string>
+    <string name="empty_subtitle">Tap + to create your first task</string>
+
+    <!-- Section -->
+    <string name="section_someday">No date</string>
+    <string name="section_paused">Paused</string>
+    <string name="section_done">Completed</string>
+
+    <!-- Category filter -->
+    <string name="filter_all">All</string>
+    <string name="filter_today">Today · %d</string>
+    <string name="today_all_done">All done for today</string>
+    <string name="today_next_task">Next task: %1$s · %2$s</string>
+    <string name="today_next_tomorrow">tomorrow</string>
+    <string name="today_show_all">Show all tasks</string>
+
+    <!-- Toasts -->
+    <string name="toast_export_success">Backup exported</string>
+    <string name="toast_export_error">Export failed</string>
+    <string name="toast_import_success">Import successful</string>
+    <string name="toast_import_error">Import failed. Your tasks were not changed.</string>
+    <string name="toast_file_invalid">Invalid file</string>
+    <string name="toast_import_no_space">Storage full: free up some space and try again. Your tasks are unchanged.</string>
+    <string name="toast_no_app">No app available for this action</string>
+    <string name="toast_import_version_error">Unsupported backup format</string>
+
+    <!-- About dialog -->
+    <string name="settings_section_theme">Theme</string>
+    <string name="settings_overdue_label">Overdue reminders</string>
+    <string name="settings_overdue_hint">Only tasks with reminders enabled are included. Every 6 days means 6, 12 and 18 days after the task date.</string>
+    <string name="dialog_close">Close</string>
+
+    <!-- Import dialog -->
+    <string name="import_dialog_title">Import backup</string>
+    <plurals name="import_dialog_message">
+        <item quantity="one">This file contains %d task.\nCurrent tasks will be replaced.</item>
+        <item quantity="other">This file contains %d tasks.\nCurrent tasks will be replaced.</item>
+    </plurals>
+
+    <!-- Common buttons -->
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_confirm">Save task</string>
+    <string name="btn_import">Import</string>
+    <string name="btn_delete">Move to Trash</string>
+    <string name="btn_ok">OK</string>
+
+    <!-- Undo snackbar -->
+    <string name="undo_label">Undo</string>
+    <string name="undo_done_label">✓ %s</string>
+    <string name="undo_deleted_label">Moved to Trash · %s</string>
+    <string name="skip_this_week">Skip this week</string>
+    <string name="skip_this_month">Skip this month</string>
+    <string name="skip_this_time">Skip this time</string>
+    <string name="skip_next">Next: %s</string>
+    <string name="undo_skipped_label">Skipped: %1$s · next %2$s</string>
+    <string name="undo_snoozed_label">Postponed: %1$s · %2$s</string>
+    <string name="task_added_label">Task added · %s</string>
+
+
+    <!-- Task form -->
+    <string name="form_new_task">New task</string>
+    <string name="form_edit_task">Edit task</string>
+    <string name="form_title_label">Title</string>
+    <string name="form_note_label">Note (optional)</string>
+    <string name="form_attachment_label">Attachment</string>
+    <string name="form_attachment_gallery">Gallery</string>
+    <string name="form_attachment_camera">Take photo</string>
+    <string name="form_checklist_label">Checklist</string>
+    <string name="form_checklist_add">Add item</string>
+    <string name="form_checklist_item_hint">Item</string>
+    <string name="cd_checklist">Checklist</string>
+    <string name="cd_remove_checklist_item">Remove item</string>
+    <string name="cd_move_up">Move up</string>
+    <string name="cd_move_down">Move down</string>
+    <string name="form_recurrence_label">Repeat</string>
+    <string name="form_recurrence_days">Days</string>
+    <string name="form_recurrence_weekly">Weekly</string>
+    <string name="form_recurrence_monthly">Monthly</string>
+    <string name="form_recurrence_oneshot">Never</string>
+    <string name="form_oneshot_someday">No date</string>
+    <string name="form_due_date_label">Task date</string>
+    <string name="form_icon_label">Icon</string>
+    <string name="form_icon_frequent">Frequent</string>
+    <string name="form_delete_title">Move to Trash?</string>
+    <string name="form_delete_message">%s</string>
+    <string name="form_discard_title">Leave without saving?</string>
+    <string name="form_discard_message">Your unsaved changes will be lost.</string>
+    <string name="btn_discard">Leave</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_delete">Move to Trash</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_resume">Resume</string>
+    <string name="cd_note">Note</string>
+    <string name="cd_attachment">Attachment</string>
+    <string name="form_attachment_remove">Remove photo</string>
+    <string name="cd_mark_done">Mark as done</string>
+    <string name="cd_restore_task">Restore task</string>
+    <string name="cd_history">Show history</string>
+    <string name="cd_duplicate">Duplicate</string>
+    <string name="duplicate_title_format">%s (copy)</string>
+
+    <!-- History dialog -->
+    <string name="history_title">History</string>
+    <string name="history_empty">No completions recorded yet</string>
+    <string name="history_done_on">%s</string>
+
+    <!-- Task actions screen (opened from the widget) -->
+    <string name="action_done">Done</string>
+    <string name="action_snooze">Postpone task</string>
+    <string name="action_edit">Edit</string>
+    <string name="tip_edit_shortcut">Tip: in the list, tap a task\'s icon to edit it directly.</string>
+    <!-- Partage d'une tâche (page d'actions) et tâche reçue d'un partage -->
+    <string name="cd_share">Share</string>
+    <string name="share_sheet_title">Share “%1$s”</string>
+    <string name="share_send">Send…</string>
+    <string name="share_send_hint">Text message, email, messaging</string>
+    <string name="share_next_due">next: %1$s</string>
+    <string name="form_received_banner">Task received: check it, then save.</string>
+    <string name="cd_close">Close</string>
+    <string name="share_qr">Show a QR code</string>
+    <string name="share_qr_hint">To another PulseTask</string>
+    <string name="qr_scan_hint">Scan with PulseTask: menu ⋮ › Scan a QR code</string>
+    <string name="qr_send">Send this QR code</string>
+    <string name="qr_share_message">“%1$s”: scan this QR code with PulseTask (menu ⋮ › Scan a QR code).</string>
+    <string name="qr_too_long">Too long for a QR code: use Send… instead.</string>
+    <string name="menu_scan_qr">Scan a QR code</string>
+    <string name="scan_sheet_hint">The QR code of a task shared from PulseTask.</string>
+    <string name="scan_take_photo">Take a photo of it</string>
+    <string name="scan_pick_image">Choose a received image</string>
+    <string name="scan_not_found">No PulseTask QR code found in this image.</string>
+    <string name="transfer_update_title">Update needed</string>
+    <string name="transfer_too_new">This QR code comes from a newer version of PulseTask (%1$s). Update your app to read it.</string>
+    <string name="transfer_sender_outdated">The person who sent it uses an older version of PulseTask: they can update it.</string>
+    <string name="form_photo_expected">This task has a photo: take it from the sender\'s screen.</string>
+
+    <!-- About — share & QR -->
+
+    <!-- Task status subtitles -->
+    <string name="status_paused">Paused</string>
+    <string name="status_someday">No date</string>
+    <plurals name="status_done_days">
+        <item quantity="one">Done · archives in %d day</item>
+        <item quantity="other">Done · archives in %d days</item>
+    </plurals>
+    <string name="status_done_tomorrow">Done · archives tomorrow</string>
+    <string name="status_done_today">Done · archives today</string>
+    <string name="status_done_kept">Done · kept</string>
+    <string name="status_snoozed_tomorrow">Postponed — tomorrow · %s</string>
+    <plurals name="status_snoozed_days">
+        <item quantity="one">Postponed — in %1$d day · %2$s</item>
+        <item quantity="other">Postponed — in %1$d days · %2$s</item>
+    </plurals>
+    <plurals name="status_overdue_days">
+        <item quantity="one">%1$d day overdue · %2$s</item>
+        <item quantity="other">%1$d days overdue · %2$s</item>
+    </plurals>
+    <string name="status_overdue_1day">1 day overdue · %1$s</string>
+    <string name="status_today">Due today · %1$s</string>
+    <string name="status_tomorrow">Tomorrow · %1$s</string>
+    <plurals name="status_in_days">
+        <item quantity="one">In %1$d day · %2$s</item>
+        <item quantity="other">In %1$d days · %2$s</item>
+    </plurals>
+
+    <!-- Recurrence labels (task card 3rd line) -->
+    <string name="rec_every_day">Every day</string>
+    <plurals name="rec_every_n_days">
+        <item quantity="one">Every %d day</item>
+        <item quantity="other">Every %d days</item>
+    </plurals>
+    <string name="rec_weekly">Every week</string>
+    <string name="rec_weekly_days">Weekly · %s</string>
+    <string name="rec_monthly">Every month</string>
+    <string name="rec_monthly_days">Monthly · %s</string>
+    <string name="rec_one_off">Does not repeat</string>
+
+    <!-- Recurrence preview (form) -->
+    <string name="rec_preview_weekly">Every %s</string>
+    <string name="rec_preview_monthly">The %s of every month</string>
+    <string name="rec_preview_someday">No date</string>
+    <string name="rec_preview_oneshot_date">Does not repeat · %s</string>
+    <string name="rec_and">and</string>
+
+    <!-- Day names — picker buttons (3 chars) -->
+    <string name="day_mon">Mon</string>
+    <string name="day_tue">Tue</string>
+    <string name="day_wed">Wed</string>
+    <string name="day_thu">Thu</string>
+    <string name="day_fri">Fri</string>
+    <string name="day_sat">Sat</string>
+    <string name="day_sun">Sun</string>
+
+    <!-- Day short names indexed by Calendar.DAY_OF_WEEK (index 0 unused, 1=Sun…7=Sat) -->
+    <string-array name="day_short_names">
+        <item />
+        <item>Sun.</item>
+        <item>Mon.</item>
+        <item>Tue.</item>
+        <item>Wed.</item>
+        <item>Thu.</item>
+        <item>Fri.</item>
+        <item>Sat.</item>
+    </string-array>
+
+    <!-- Month day -->
+    <string name="month_first_ordinal">1st</string>
+    <string name="month_day_format">%1$d</string>
+    <string name="month_last_day">Last day</string>
+    <string name="month_last_day_short">last</string>
+
+    <!-- Icons -->
+    <string name="icon_moto">Moto</string>
+    <string name="icon_car">Car</string>
+    <string name="icon_bike">Bike</string>
+    <string name="icon_security">Security</string>
+    <string name="icon_home">Home</string>
+    <string name="icon_health">Health</string>
+    <string name="icon_pets">Pet</string>
+    <string name="icon_garden">Garden</string>
+    <string name="icon_shopping">Shopping</string>
+    <string name="icon_work">Work</string>
+    <string name="icon_sport">Sport</string>
+    <string name="icon_hobby">Hobby</string>
+    <string name="icon_tools">Tools</string>
+    <string name="icon_admin">Admin</string>
+    <string name="icon_other">Other</string>
+
+    <!-- Theme names -->
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">PulseTask Reminders</string>
+    <string name="notification_channel_description">Task reminders and overdue alerts</string>
+    <string name="notification_someday_digest_title">Tasks without a date</string>
+    <plurals name="notification_someday_digest_body">
+        <item quantity="one">You have %d task waiting without a date</item>
+        <item quantity="other">You have %d tasks waiting without a date</item>
+    </plurals>
+    <plurals name="notification_overdue_summary_title">
+        <item quantity="one">%d overdue task</item>
+        <item quantity="other">%d overdue tasks</item>
+    </plurals>
+    <plurals name="notification_body_ndays">
+        <item quantity="one">Due in %d day</item>
+        <item quantity="other">Due in %d days</item>
+    </plurals>
+    <string name="notification_body_tomorrow">Due tomorrow</string>
+    <string name="notification_body_today">Due today</string>
+    <string name="notif_action_done">Done</string>
+    <string name="notif_action_snooze">Postpone 1 day</string>
+    <string name="notif_action_later">Later (6 PM)</string>
+
+    <!-- Tile -->
+    <plurals name="tile_overdue">
+        <item quantity="one">%d overdue</item>
+        <item quantity="other">%d overdue</item>
+    </plurals>
+    <plurals name="tile_today">
+        <item quantity="one">%d today</item>
+        <item quantity="other">%d today</item>
+    </plurals>
+    <string name="tile_overdue_today">%1$s · %2$s</string>
+    <string name="tile_up_to_date">Up to date</string>
+
+    <!-- Widget -->
+    <string name="widget_no_tasks">No upcoming tasks</string>
+    <string name="widget_overdue">Overdue · %s</string>
+    <string name="widget_today">Today · %s</string>
+    <string name="widget_tomorrow">Tomorrow · %s</string>
+    <plurals name="widget_in_days">
+        <item quantity="one">In %1$d day · %2$s</item>
+        <item quantity="other">In %1$d days · %2$s</item>
+    </plurals>
+    <!-- Aperçu du widget dans le sélecteur de widgets (exemples fixes) -->
+    <string name="widget_preview_task1">Vacuum filter</string>
+    <string name="widget_preview_due1">Today · 2 Jun</string>
+    <string name="widget_preview_task2">Car tyre pressure</string>
+    <string name="widget_preview_due2">In 4 days · 6 Jun</string>
+    <string name="widget_preview_task3">Smoke detectors</string>
+    <string name="widget_preview_due3">In 28 days · 30 Jun</string>
+
+    <string name="recurrence_start">Repeat from</string>
+    <string name="recurrence_pick_start">Select a date</string>
+    <string name="recurrence_remove_start">Clear repeat start date</string>
+    <string name="alarm_active">Task alarm</string>
+    <string name="alarm_channel">Alarm notification channel</string>
+    <string name="alarm_stop">Stop ringing</string>
+    <string name="alarm_max_volume">Use maximum alarm volume</string>
+    <string name="alarm_speak">Speak task name</string>
+    <string name="form_recurrence_yearly">Yearly</string>
+    <string name="rec_yearly">Every year</string>
+    <string name="alarm_keep_awake">Keep the alarm screen awake</string>
+    <string name="alarm_snoozed_reminder">Snoozed task reminder</string>
+    <string name="alarm_snooze_action">Snooze %s</string>
+    <string name="alarm_snooze_minutes">%d min</string>
+    <plurals name="alarm_snooze_hours">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+    <string name="alarm_full_screen">Full-screen alarms</string>
+    <string name="alarm_wake_screen">Wake the screen when ringing</string>
+    <string name="alarm_speak_locked">Speak task name while locked</string>
+    <string name="alarm_show_locked_name">Show task name on the lock screen</string>
+    <string name="alarm_show_locked_note">Show task note on the lock screen</string>
+    <string name="alarm_bypass_dnd">Bypass Do Not Disturb</string>
+    <string name="alarm_dnd_manage">Manage Do Not Disturb access</string>
+    <string name="alarm_dnd_limit">Android controls which interruptions are allowed. The bypass channel may use its own system sound and does not override total silence.</string>
+    <string name="alarm_dnd_channel">Alarms with Do Not Disturb exception</string>
+    <string name="alarm_custom_snooze">Custom snooze</string>
+    <string name="alarm_snooze_input_hours">Hours</string>
+    <string name="alarm_snooze_input_minutes">Minutes</string>
+    <string name="alarm_snooze_mixed">%1$s %2$d min</string>
+    <string name="alarm_test_title">Test alarm</string>
+    <string name="alarm_test_note">Preview your alarm settings.</string>
+    <string name="alarm_test_now">Test alarm now</string>
+    <string name="alarm_test_delayed">Test alarm in 15 seconds</string>
+    <string name="alarm_test_scheduled">Test alarm scheduled. You can lock your phone now.</string>
+    <string name="alarm_test_unavailable">The test alarm could not start. Check notification and alarm permissions.</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_amoled">AMOLED Dark</string>
+    <string name="dashboard_progress">Completed: %1$d · Remaining: %2$d</string>
+    <string name="dashboard_percent">%d%%</string>
+    <string name="calendar_previous_month">Previous month</string>
+    <string name="calendar_next_month">Next month</string>
+    <string name="qr_preview_failed">This QR code could not be generated.</string>
+    <string name="task_schedule_title">Schedule</string>
+</resources>

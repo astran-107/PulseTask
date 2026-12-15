@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Notifications -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+
+    <queries>
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
+    </queries>
+
+    <!-- WorkManager -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- Rappels à l'heure pile, même en veille (AlarmManager.setExactAndAllowWhileIdle) : USE_EXACT_ALARM
+         dès Android 13 (prévue pour les applis de rappels, accordée à l'installation) ; Android 12 n'a que
+         SCHEDULE_EXACT_ALARM (retirable par l'utilisateur : rappels alors à quelques minutes près). -->
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32" />
+    <!-- Les alarmes ne survivent pas à un redémarrage : reprogrammées par TimeChangeReceiver -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Ajoutée par WorkManager mais inutilisée (aucune contrainte réseau) : retirée pour ne pas afficher "accès réseau" -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
+    <!-- Pièce jointe : prise de photo directe (galerie ne demande aucune permission) -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- La permission CAMERA rend la caméra OBLIGATOIRE par défaut (aapt2 : uses-implied-feature) :
+         allow installation on devices without a camera. -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <!-- Sauvegarde Android : autorisée par le système, mais c'est PulseTaskBackupAgent qui décide selon le
+         réglage de l'utilisateur (désactivée par défaut). fullBackupOnly : Auto Backup via l'agent. -->
+    <application
+        android:allowBackup="true"
+        android:backupAgent=".backup.PulseTaskBackupAgent"
+        android:fullBackupOnly="true"
+        android:enableOnBackInvokedCallback="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PulseTask">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.PulseTask">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- « Partager vers PulseTask » : texte (et photo) reçus → formulaire de création rempli -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity>
+
+        <activity
+            android:name=".notification.AlarmActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:taskAffinity="${applicationId}.alarm"
+            android:theme="@style/Theme.PulseTask.Alarm" />
+
+        <service
+            android:name=".notification.AlarmService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+
+        <receiver
+            android:name=".notification.NotificationActionReceiver"
+            android:exported="false" />
+
+        <!-- Alarmes des rappels (NotificationScheduler) : seules nos propres alarmes l'appellent. -->
+        <receiver
+            android:name=".notification.ReminderReceiver"
+            android:exported="false" />
+
+        <!-- Changement de fuseau horaire ou d'heure, redémarrage, mise à jour de l'appli, permission
+             d'alarmes exactes accordée : rappels reprogrammés. Diffusions protégées (seul le système
+             peut les émettre), d'où exported="true" sans risque. -->
+        <receiver
+            android:name=".notification.TimeChangeReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".widget.PulseTaskWidgetReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/pulsetask_widget_info" />
+        </receiver>
+
+        <service
+            android:name=".tile.PulseTaskTileService"
+            android:icon="@drawable/ic_tile_task"
+            android:label="@string/app_name"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>
